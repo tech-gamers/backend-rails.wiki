@@ -1,0 +1,8 @@
+- data
+  - relational DB : Postgresql
+  - search engine : Elastic Search
+- backend : Rails
+- frontend : Angular
+- infra
+  - CI : Github Actions
+  - deployment : AWS
